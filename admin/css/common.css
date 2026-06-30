@@ -1,0 +1,159 @@
+:root {
+    --teal: #2e8b8b;
+    --teal_hover: #279e8c;
+}
+
+* {
+    font-family: "Poppins", sans-serif;
+}
+
+.h-font {
+    font-family: "Merienda", cursive;
+}
+
+/* hide number input arrows */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type=number] {
+    -moz-appearance: textfield;
+}
+
+/* Swiper styles */
+.swiper {
+    width: 100%;
+    height: 500px;
+}
+
+.swiper-slide {
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Custom button background */
+.custom-bg {
+    background-color: var(--teal);
+    border: 1px solid var(--teal);
+}
+
+.custom-bg:hover {
+    background-color: var(--teal_hover);
+    border-color: var(--teal_hover);
+}
+
+/* Horizontal line */
+.h-line {
+    width: 150px;
+    margin: 0 auto;
+    height: 1.7px;
+}
+
+/* Alert box */
+.custom-alert {
+    position: fixed;
+    top: 80px;
+    right: 25px;
+}
+
+/* ========================
+   DASHBOARD / SIDEBAR FIX
+   ======================== */
+
+/* Sticky top navbar */
+.container-fluid.bg-dark {
+    position: sticky;
+    top: 0;
+    z-index: 1020; /* stays above sidebar */
+    padding: 0.75rem 1rem;
+}
+
+/* Sidebar styling */
+#dashboard-menu {
+    position: fixed; /* fixes sidebar */
+    top: 56px; /* below top navbar */
+    left: 0;
+    width: 220px; /* sidebar width */
+    height: calc(100vh - 56px); /* full height minus navbar */
+    overflow-y: auto; /* scroll if content overflows */
+    background-color: #212529; /* dark background */
+    border-right: 1px solid #6c757d; /* separator line */
+    padding-top: 15px;
+    z-index: 1010;
+}
+
+/* Sidebar nav links */
+#dashboard-menu .nav-link {
+    display: block;
+    padding: 10px 15px;
+    color: #fff;
+}
+
+#dashboard-menu .nav-link:hover {
+    background-color: #495057;
+    color: #fff;
+}
+
+/* Submenu links */
+#dashboard-menu .collapse .nav-link {
+    padding-left: 30px; /* indent for sub-items */
+}
+
+/* Main content spacing */
+.main-content {
+    margin-left: 220px; /* leave space for sidebar */
+    padding: 20px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+    #dashboard-menu {
+        position: relative;
+        top: 0;
+        width: 100%;
+        height: auto;
+        border-right: none;
+    }
+    .main-content {
+        margin-left: 0;
+    }
+}
+.main-content .card {
+    width: 100%;
+}
+#iframe {
+    height: 300px;
+    width: 100%;
+    border: 1px solid #dee2e6;
+}
+
+
+.custom-alert {
+    position: fixed;
+    top: 80px;
+    right: 25px;
+    z-index: 9999;
+    min-width: 300px;
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+
